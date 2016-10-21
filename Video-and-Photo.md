@@ -14,4 +14,4 @@ Drum in action:
 Screenshot of online user interface:
 ![](https://github.com/deng41/hopefully/blob/master/685761343019749820.jpg)
 
-[Control servo through web user interface](https://youtu.be/nxU9ewpJ9kM)
+![](https://youtu.be/nxU9ewpJ9kM)
