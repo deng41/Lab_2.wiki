@@ -29,7 +29,5 @@ Screenshot of online user interface:
 
 [video for playing plastic bottle instrument](https://youtu.be/RAJ7_2KC3cg):
 
-https://www.youtube.com/embed/RAJ7_2KC3cg
 
-[video for playing plastic bottle instrument](https://www.youtube.com/embed/RAJ7_2KC3cg):
 
