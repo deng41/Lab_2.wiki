@@ -27,7 +27,13 @@ Screenshot of online user interface:
 
 
 
-[video for playing plastic bottle instrument](https://youtu.be/RAJ7_2KC3cg):
+[Video for playing plastic bottle instrument](https://youtu.be/RAJ7_2KC3cg):
+
+
+
+
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/HqQV4Vp_3CI/0.jpg)](http://www.youtube.com/watch?v=HqQV4Vp_3CI "Video Title")
 
 
 
