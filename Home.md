@@ -10,3 +10,13 @@ Shuang Feng ID:204759025 <br>
 Jingxian Xu ID:604721196 <br>
 Chenkai Ling ID:104777195 <br>
 Tianyu Deng ID:304758879 <br>
+
+Contribution <br>
+Building web user interface: everyone 25% <br>
+Setting up internet/web: everyone 25% <br>
+Board 1 communications: Chenkai 50% Tianyu 50% <br>
+Servo motion: Chenkai 50% Tianyu 50% <br>
+Board 2 communications: Shuang 50% Jingxian 50% <br>
+Sensor: Shuang 50% Jingxian 50% <br>
+Github web page: everyone 25% <br>
+Video filming: everyone 25%
