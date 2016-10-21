@@ -15,3 +15,6 @@ Screenshot of online user interface:
 ![](https://github.com/deng41/hopefully/blob/master/685761343019749820.jpg)
 
 [Video for controlling the servo through Web user interface](https://youtu.be/nxU9ewpJ9kM)
+[Video for Controlling servo through IR remote control](https://youtu.be/1tw1rDg-A80)
+[Video for controlling servo through ultrasonic sensor](https://youtu.be/HqQV4Vp_3CI)
+[video for playing plastic bottle instrument](https://youtu.be/RAJ7_2KC3cg)
