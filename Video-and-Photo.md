@@ -14,4 +14,4 @@ Drum in action:
 Screenshot of online user interface:
 ![](https://github.com/deng41/hopefully/blob/master/685761343019749820.jpg)
 
-![](https://youtu.be/nxU9ewpJ9kM)
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/watch?v=nxU9ewpJ9kM&feature=youtu.be/0.jpg)](https://youtu.be/nxU9ewpJ9kM)
