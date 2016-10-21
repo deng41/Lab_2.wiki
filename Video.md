@@ -1,0 +1,9 @@
+Servo turned on and off by web/online user interface:
+
+Servo speed up/down by web/online user interface:
+
+Servo 1 speed up/down by distance sensor:
+
+Servo 2 turned on and off by RF controller:
+
+Drum in action:
