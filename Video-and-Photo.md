@@ -1,3 +1,6 @@
+schematic:
+![](https://github.com/deng41/hopefully/blob/master/411452282881111774.png)
+
 Servo turned on and off by web/online user interface:
 
 Servo speed up/down by web/online user interface:
